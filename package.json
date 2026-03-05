@@ -1,0 +1,13 @@
+{
+  "name": "fourmeme-monitor",
+  "version": "1.0.0",
+  "description": "FourMeme token launch monitor with WebSocket push and HTTP API",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
